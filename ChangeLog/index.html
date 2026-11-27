@@ -1,0 +1,654 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Tracking features, fixes, and balancing for the Flood gamemode.">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Flood Gamemode Changelog - Flood Development Roadmap</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#flood-gamemode-changelog" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Flood Development Roadmap" class="md-header__button md-logo" aria-label="Flood Development Roadmap" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Flood Development Roadmap
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Flood Gamemode Changelog
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4m0-7c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../index.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../todo/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Development Roadmap
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Flood Development Roadmap" class="md-nav__button md-logo" aria-label="Flood Development Roadmap" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Flood Development Roadmap
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../todo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="flood-gamemode-changelog">Flood Gamemode Changelog<a class="headerlink" href="#flood-gamemode-changelog" title="Permanent link">&para;</a></h1>
+<p>This changelog records the work completed during the P0 and P1 implementation passes and the follow-up boat, buoyancy, content, and stability fixes. Items that still require live server verification remain in <code>P0_P1_TESTING.md</code>.</p>
+<blockquote>
+<p>Time estimates assume one developer familiar with Garry's Mod Lua. They cover implementation and basic static checks; live multiplayer testing, tuning, content installation, and unexpected debugging are additional.
+Estimates on related bullets may overlap because several bullets can describe parts of the same implementation.</p>
+</blockquote>
+<h2 id="p0-security-stability-and-data-safety">P0 - Security, Stability, and Data Safety<a class="headerlink" href="#p0-security-stability-and-data-safety" title="Permanent link">&para;</a></h2>
+<h3 id="input-validation-and-abuse-prevention">Input validation and abuse prevention<a class="headerlink" href="#input-validation-and-abuse-prevention" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added shared finite-number validation for cash, timer, shop, limit, and configuration inputs. <em>(est. 20-45 minutes)</em></li>
+<li>Invalid <code>NaN</code>, infinity, negative, inappropriate decimal, and excessive values are rejected. <em>(est. 30-60 minutes)</em></li>
+<li>Added per-player action rate limits for purchases, payments, party actions, and prop-protection messages. <em>(est. 1-2 hours)</em></li>
+<li>Shop requests accept stable item IDs while retaining validated legacy numeric-index compatibility. <em>(est. 30-60 minutes)</em></li>
+<li>Party acceptance now requires a valid, unexpired, server-issued invitation. <em>(est. 30-60 minutes)</em></li>
+<li>Restricted Nadmod configuration changes to known settings and safe ranges. <em>(est. 20-45 minutes)</em></li>
+<li>Added validity checks to reviewed delayed callbacks so disconnected players and removed entities are not reused. <em>(est. 20-45 minutes)</em></li>
+</ul>
+<h3 id="player-persistence">Player persistence<a class="headerlink" href="#player-persistence" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Moved saves to <code>data/flood/players/&lt;SteamID64&gt;.txt</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Added migration from legacy <code>data/flood/&lt;UniqueID&gt;.txt</code> saves. <em>(est. 2-4 hours)</em></li>
+<li>Added save schema version 2. <em>(est. 30-60 minutes)</em></li>
+<li>Added safe defaults and logging for missing or malformed player data. <em>(est. 20-45 minutes)</em></li>
+<li>Added persistence for owned skins and the equipped skin. <em>(est. 2-4 hours)</em></li>
+<li>Equipped skins are restored on spawn. <em>(est. 20-45 minutes)</em></li>
+<li>Added automatic saves every 60 seconds alongside disconnect and shutdown saves. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h3 id="cash-and-transaction-safety">Cash and transaction safety<a class="headerlink" href="#cash-and-transaction-safety" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added the configurable <code>flood_max_cash</code> balance cap. <em>(est. 30-60 minutes)</em></li>
+<li>Added disk-backed transfer journals under <code>data/flood/transactions/</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Incomplete transfers are recovered during server startup. <em>(est. 30-60 minutes)</em></li>
+<li>Failed transfers restore both player balances. <em>(est. 30-60 minutes)</em></li>
+<li>Added dated operational logs under <code>data/flood/logs/</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Logs cover purchases, sales, refunds, transfers, admin changes, migrations, invalid data, missing water controllers, challenges, destroyed props, and round winners. <em>(est. 2-4 hours)</em></li>
+<li>Added <code>fm_transactions</code> for viewing recent transactions. <em>(est. 30-60 minutes)</em></li>
+<li>Admins can inspect another player's transactions with <code>fm_transactions &lt;player&gt;</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Updated <code>fm_pay</code> and its shop UI path to correctly handle exact player names containing spaces. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h3 id="prop-health-damage-sales-and-refunds">Prop health, damage, sales, and refunds<a class="headerlink" href="#prop-health-damage-sales-and-refunds" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Prop health is clamped from zero to its recorded base health. <em>(est. 20-45 minutes)</em></li>
+<li>Repair weapons can no longer heal beyond base health. <em>(est. 30-60 minutes)</em></li>
+<li>Props are marked before sale or refund to prevent duplicate payouts. <em>(est. 1-2 hours)</em></li>
+<li>End-of-round refunds use recorded purchase price and remaining-health percentage. <em>(est. 1-2 hours)</em></li>
+<li>Sale and refund paths validate ownership and numeric values. <em>(est. 1-2 hours)</em></li>
+<li>Purchased props record price, health, and buoyancy metadata. <em>(est. 2-4 hours)</em></li>
+<li>Prop-damage rewards cannot exceed actual damage dealt to remaining health. <em>(est. 30-60 minutes)</em></li>
+<li>Owners and party members cannot farm friendly prop damage while friendly fire is disabled. <em>(est. 1-2 hours)</em></li>
+<li>Prop destruction records attacker and owner information and announces the event. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h3 id="server-resilience">Server resilience<a class="headerlink" href="#server-resilience" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Missing water controllers are logged without stopping the entire gamemode. <em>(est. 2-4 hours)</em></li>
+<li>Rounds continue without moving water when no compatible controller exists. <em>(est. 30-60 minutes)</em></li>
+<li>Corrected misleading ConVar defaults and descriptions. <em>(est. 20-45 minutes)</em></li>
+<li>Added safe fallbacks to shop availability validation when a shop table fails to load. <em>(est. 20-45 minutes)</em></li>
+<li>Shop loading failures now produce a clear Flood error instead of crashing <code>pairs()</code>. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h2 id="p1-water-boats-and-buoyancy">P1 - Water, Boats, and Buoyancy<a class="headerlink" href="#p1-water-boats-and-buoyancy" title="Permanent link">&para;</a></h2>
+<h3 id="enhanced-buoyancy">Enhanced buoyancy<a class="headerlink" href="#enhanced-buoyancy" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added <code>gamemode/server/sv_buoyancy.lua</code>. <em>(est. 2-4 hours)</em></li>
+<li>Supplemental lift applies only to CPPI-owned <code>prop_physics</code> entities during flood and fight phases. <em>(est. 30-60 minutes)</em></li>
+<li>Buoyancy samples five points across each prop instead of relying only on its origin. <em>(est. 2-4 hours)</em></li>
+<li>Lift scales with submerged fraction, physics mass, global tuning, and per-item buoyancy. <em>(est. 2-4 hours)</em></li>
+<li>Added linear and angular water damping. <em>(est. 30-60 minutes)</em></li>
+<li>Frozen, held, invalid, refunded, destroyed, ownerless, and blacklisted props are skipped. <em>(est. 1-2 hours)</em></li>
+<li>Welded boat angles are preserved instead of forcibly leveling every prop. <em>(est. 30-60 minutes)</em></li>
+<li>Wood and plastic props receive stronger flotation defaults than metal and armor props. <em>(est. 20-45 minutes)</em></li>
+<li>Buoyant shop props default to <code>1.65</code>; armor props default to <code>0.9</code>. <em>(est. 20-45 minutes)</em></li>
+<li>Configured buoyancy affects Source's native physics buoyancy ratio and Flood's supplemental lift. <em>(est. 2-4 hours)</em></li>
+<li>Added cached inferred model and material buoyancy values. <em>(est. 2-4 hours)</em></li>
+<li>Added configurable processing intervals and force limits. <em>(est. 30-60 minutes)</em></li>
+<li>Added server-side administrator debug sample points. <em>(est. 30-60 minutes)</em></li>
+<li>Added map-configurable model blacklists. <em>(est. 1-2 hours)</em></li>
+<li>Added minimum rise-speed recovery for deeply submerged buoyant props. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h3 id="model-specific-flotation-fixes">Model-specific flotation fixes<a class="headerlink" href="#model-specific-flotation-fixes" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Set the HeliBomb to an explicit <code>2.25</code> buoyancy multiplier. <em>(est. 2-4 hours)</em></li>
+<li>Set Wooden Shelf 2 (<code>models/props_c17/furnitureshelf001a.mdl</code>) to an explicit <code>3.5</code> multiplier. <em>(est. 30-60 minutes)</em></li>
+<li>Added model-specific surface detection and recovery behavior for Wooden Shelf 2. <em>(est. 30-60 minutes)</em></li>
+<li>Improved detection for props whose origin or ordinary sample points fall outside the detected water volume. <em>(est. 30-60 minutes)</em></li>
+<li>Restored normal gravity when enhanced buoyancy is disabled or the active flood/fight phase ends. <em>(est. 2-4 hours)</em></li>
+<li>Replaced dangerous first-contact lift impulses with smooth, acceleration-limited velocity recovery. <em>(est. 30-60 minutes)</em></li>
+<li>Capped enhanced upward speed and reduced the native buoyancy-ratio ceiling to prevent props launching players. <em>(est. 2-4 hours)</em></li>
+</ul>
+<h3 id="buoyancy-convars">Buoyancy ConVars<a class="headerlink" href="#buoyancy-convars" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>flood_buoyancy_enabled</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_multiplier</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_damping</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_interval</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_max_force</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_min_rise_speed</code> <em>(est. 2-4 hours)</em></li>
+<li><code>flood_buoyancy_debug</code> <em>(est. 2-4 hours)</em></li>
+</ul>
+<h3 id="boat-boarding-assist">Boat boarding assist<a class="headerlink" href="#boat-boarding-assist" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added <code>gamemode/server/sv_boatboarding.lua</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Pressing Use (<code>E</code>) while aiming at an owned boat prop provides a controlled upward and inward boost. <em>(est. 30-60 minutes)</em></li>
+<li>Boarding assistance is restricted to flood and fight phases. <em>(est. 1-2 hours)</em></li>
+<li>Ownerless, refunded, distant, non-prop, and other players' props are rejected. <em>(est. 1-2 hours)</em></li>
+<li>Added range, upward speed, forward speed, and cooldown controls. <em>(est. 30-60 minutes)</em></li>
+<li>Added <code>flood_boarding_assist</code>, <code>flood_boarding_range</code>, <code>flood_boarding_up_speed</code>, <code>flood_boarding_forward_speed</code>, and <code>flood_boarding_cooldown</code>. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h3 id="water-controllers-and-water-damage">Water controllers and water damage<a class="headerlink" href="#water-controllers-and-water-damage" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added configurable water-controller target names. <em>(est. 30-60 minutes)</em></li>
+<li>Added global rise and drain speed overrides. <em>(est. 30-60 minutes)</em></li>
+<li>Added per-controller rise speed, drain speed, and delay configuration. <em>(est. 30-60 minutes)</em></li>
+<li>Added <code>data/flood/maps/&lt;map&gt;.json</code> map configuration support. <em>(est. 30-60 minutes)</em></li>
+<li>Added a flood progress bar to the HUD. <em>(est. 1-2 hours)</em></li>
+<li>Added a ten-second phase-change warning. <em>(est. 20-45 minutes)</em></li>
+<li>Water damage now scales with <code>WaterLevel</code> and accumulated exposure time. <em>(est. 30-60 minutes)</em></li>
+<li>Added configurable grace time before water damage starts. <em>(est. 30-60 minutes)</em></li>
+<li>Added drowning sounds, blue damage flashes, drowning messages, and out-of-world detection and logging. <em>(est. 1-2 hours)</em></li>
+<li>Added <code>flood_water_target</code>, <code>flood_water_rise_speed</code>, <code>flood_water_drain_speed</code>, <code>flood_wh_grace</code>, and <code>flood_wh_ramp</code>. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h2 id="p1-rounds-and-combat">P1 - Rounds and Combat<a class="headerlink" href="#p1-rounds-and-combat" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Replaced loose global round timers with <code>GM.RoundTimes</code> and accessor methods. <em>(est. 30-60 minutes)</em></li>
+<li>Round state and timers synchronize once per second. <em>(est. 2-4 hours)</em></li>
+<li>Timer commands use validated inputs and allow safe zero-second transitions. <em>(est. 30-60 minutes)</em></li>
+<li>Build and flood phases move to reset when fewer than two players remain. <em>(est. 30-60 minutes)</em></li>
+<li>Winner handling covers solo survivors, surviving parties, no survivors, and timeouts. <em>(est. 2-4 hours)</em></li>
+<li>Late joiners remain excluded from active rounds. <em>(est. 20-45 minutes)</em></li>
+<li>Added the <code>/ready</code> command and optional <code>flood_ready_required</code> gating. <em>(est. 1-2 hours)</em></li>
+<li>Added configurable direct fight-phase PvP with <code>flood_pvp_enabled</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Added configurable party friendly fire with <code>flood_party_friendly_fire</code>. <em>(est. 1-2 hours)</em></li>
+<li>Added per-round survival, kills, prop damage, destroyed props, and earnings statistics. <em>(est. 30-60 minutes)</em></li>
+<li>Added an end-of-round summary. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h2 id="p2-current-implementation-pass">P2 - Current Implementation Pass<a class="headerlink" href="#p2-current-implementation-pass" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Restricted normal building tools to axis and weld; disabled tools that spawn entities, remove paid props, alter physics, or bypass the Flood shop. <em>(est. 20-45 minutes)</em></li>
+<li>Added build-phase, world-target, ownership, donator, and disabled-tool rejection messages. <em>(est. 30-60 minutes)</em></li>
+<li>Prevented bundled Nadmod PP from replacing or partially initializing over another active CPPI provider. <em>(est. 30-60 minutes)</em></li>
+<li>Registered map-created entities as World-owned after map initialization and cleanup, including client ownership synchronization. <em>(est. 1-2 hours)</em></li>
+<li>Added configurable party size through <code>flood_party_max_size</code>, defaulting to 3. <em>(est. 20-45 minutes)</em></li>
+<li>Added party leadership transfer with confirmation and server validation. <em>(est. 2-4 hours)</em></li>
+<li>Added leave and rename confirmations. <em>(est. 30-60 minutes)</em></li>
+<li>Confirmed party invitations expire after 30 seconds and use action rate limits. <em>(est. 1-2 hours)</em></li>
+<li>Added HUD alive-player and owned-prop/limit counters. <em>(est. 1-2 hours)</em></li>
+<li>Added visible and audible phase warnings at 60, 30, 10, and 5 seconds. <em>(est. 20-45 minutes)</em></li>
+<li>Added permission-controlled <code>!round start|pause|skip|reset</code> administration. <em>(est. 30-60 minutes)</em></li>
+<li>Added console-safe <code>flood_round_control start|pause|skip|reset</code> administration. <em>(est. 30-60 minutes)</em></li>
+<li>Added replicated <code>flood_count_bots_as_players</code> testing support. Enabled bots count toward round minimums, ready requirements, low-player resets, and HUD totals. <em>(est. 1-2 hours)</em></li>
+</ul>
+<h2 id="p3-map-and-content-foundation">P3 - Map and Content Foundation<a class="headerlink" href="#p3-map-and-content-foundation" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Added startup map validation for the recommended <code>fm_</code> prefix, supported spawn counts, and water controllers. <em>(est. 2-4 hours)</em></li>
+<li>Added the server/admin <code>flood_validate_map</code> command. <em>(est. 1-2 hours)</em></li>
+<li>Extended map JSON with validated per-phase timer overrides. <em>(est. 1-2 hours)</em></li>
+<li>Added case-insensitive per-map shop prop blacklists. <em>(est. 1-2 hours)</em></li>
+<li>Logged map configuration and validation reports. <em>(est. 20-45 minutes)</em></li>
+<li>Added <code>MAP_AUTHORING.md</code> and <code>P3_CHANGES_AND_TESTING.md</code>. <em>(est. 30-60 minutes)</em></li>
+<li>Added a scoped <code>fm_buildaboat_canal_b12wn</code> fix that disables <code>trigger_teleport</code> ID 501 during Flood/Get-on-your-boat and re-enables it during Reset. <em>(est. 30-60 minutes)</em></li>
+<li>Added the public <code>FloodGameStateChanged(previousState, newState)</code> hook for phase-specific map behavior. <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h2 id="p1-economy-and-shop">P1 - Economy and Shop<a class="headerlink" href="#p1-economy-and-shop" title="Permanent link">&para;</a></h2>
+<h3 id="shop-safety-and-usability">Shop safety and usability<a class="headerlink" href="#shop-safety-and-usability" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Added stable IDs and category names for props, weapons, and skins. <em>(est. 1-2 hours)</em></li>
+<li>Server purchases use stable IDs with validated legacy numeric compatibility. <em>(est. 1-2 hours)</em></li>
+<li>Added startup validation for missing prop models, skin models, and SWEP classes. <em>(est. 20-45 minutes)</em></li>
+<li>Missing content is marked unavailable in the UI and rejected server-side. <em>(est. 20-45 minutes)</em></li>
+<li>Added synchronization for owned weapons, owned skins, and equipped skins. <em>(est. 30-60 minutes)</em></li>
+<li>Added search and alphabetical sorting to prop, weapon, and skin catalogues. <em>(est. 1-2 hours)</em></li>
+<li>Added confirmation dialogs for expensive purchases. <em>(est. 1-2 hours)</em></li>
+<li>Prop tooltips show ID, category, health, model mass, buoyancy, price, and maximum refund. <em>(est. 2-4 hours)</em></li>
+<li>Weapon tooltips identify configured damage as Flood prop damage. <em>(est. 1-2 hours)</em></li>
+<li>Shop panels identify owned, equipped, unavailable, and donator-only states. <em>(est. 30-60 minutes)</em></li>
+<li>Added configurable starting cash, cash cap, prop-damage income, skin resale rate, prop refund rate, and purchase-confirmation threshold. <em>(est. 1-2 hours)</em></li>
+<li>Added optional damage challenges, disabled by default. <em>(est. 1-2 hours)</em></li>
+</ul>
+<h3 id="devinity-addon-shop-import">Devinity addon shop import<a class="headerlink" href="#devinity-addon-shop-import" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Read the model content supplied in the <code>ADDON IGNORE</code> directory. <em>(est. 30-60 minutes)</em></li>
+<li>Added 114 standalone Devinity props to the prop shop. <em>(est. 2-4 hours)</em></li>
+<li>Added 97 Devinity player models to the skin shop. <em>(est. 2-4 hours)</em></li>
+<li>Excluded accessory pieces, support models, and first-person arm models. <em>(est. 20-45 minutes)</em></li>
+<li>Imported wood and plastic items as buoyant props. <em>(est. 30-60 minutes)</em></li>
+<li>Imported metal and heavy miscellaneous items as armor props. <em>(est. 30-60 minutes)</em></li>
+<li>Assigned increased price and health to special props. <em>(est. 30-60 minutes)</em></li>
+<li>Assigned separate prices to regular and seasonal player models. <em>(est. 30-60 minutes)</em></li>
+<li>Generates readable item names from model filenames. <em>(est. 30-60 minutes)</em></li>
+<li>Confirmed all 211 imported shop model paths are unique. <em>(est. 2-4 hours)</em></li>
+<li>Fixed an accidental leading <code>+</code> that initially prevented <code>sh_shoplist.lua</code> from loading. <em>(est. 20-45 minutes)</em></li>
+</ul>
+<p>The Devinity files still need to be installed or mounted as normal Garry's Mod content. The temporary <code>ADDON IGNORE</code> directory is only the import source and is not itself a standard mounted addon location.</p>
+<h3 id="economy-and-shop-convars">Economy and shop ConVars<a class="headerlink" href="#economy-and-shop-convars" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>flood_starting_cash</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_max_cash</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_prop_damage_cash_multiplier</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_sell_multiplier</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_prop_refund_multiplier</code> <em>(est. 1-2 hours)</em></li>
+<li><code>flood_purchase_confirm_threshold</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_challenges_enabled</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_challenge_reward</code> <em>(est. 30-60 minutes)</em></li>
+<li><code>flood_challenge_damage_goal</code> <em>(est. 30-60 minutes)</em></li>
+</ul>
+<h2 id="interface-and-party-updates">Interface and Party Updates<a class="headerlink" href="#interface-and-party-updates" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Added party-member identification to the HUD and scoreboard. <em>(est. 1-2 hours)</em></li>
+<li>Fixed <code>/ready</code> so it operates during the waiting phase, displays its count in the correct HUD phase, and starts a round after two players ready up. <em>(est. 20-45 minutes)</em></li>
+<li>Added <code>!ready</code> as an alternative ready command and enabled ready-required round starts by default. <em>(est. 1-2 hours)</em></li>
+<li>Restricted the shop Admin tab and its cash/timer commands to the dedicated ULib permission node <code>flood admin commands</code>; the menu rebuilds when the player's access changes. <em>(est. 1-2 hours)</em></li>
+<li>Added server-side party-name filtering with character restrictions, leetspeak normalization, repeated-character normalization, substring detection, and one-edit fuzzy matching for blocked offensive terms. <em>(est. 2-4 hours)</em></li>
+<li>Replaced nickname-derived default party names with neutral numbered names so player nicknames cannot bypass party-name filtering. <em>(est. 2-4 hours)</em></li>
+<li>Improved shop close behavior so cursor and keyboard focus are restored reliably. <em>(est. 20-45 minutes)</em></li>
+<li>Added owned, equipped, unavailable, and donator-only visual states to shop content. <em>(est. 30-60 minutes)</em></li>
+<li>Added flood progress and phase-warning HUD information. <em>(est. 1-2 hours)</em></li>
+<li>Made the tools panel tolerate unnamed or partially registered spawnmenu categories instead of passing nil labels into VGUI. <em>(est. 20-45 minutes)</em></li>
+<li>Prevented stale prop-protection refresh timers from calling removed panels after the shop is rebuilt. <em>(est. 20-45 minutes)</em></li>
+<li>Cleared stale NADMOD control-panel references and guarded network/delayed refreshes before calling <code>ClearControls</code>. <em>(est. 20-45 minutes)</em></li>
+</ul>
+<h2 id="documentation">Documentation<a class="headerlink" href="#documentation" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Expanded <code>README.md</code> with installation requirements, persistence, migration, logs, transaction journals, map JSON configuration, buoyancy tuning, boat boarding, readiness, and challenges. <em>(est. 2-4 hours)</em></li>
+<li>Created and maintained <code>TODO.md</code> with P0/P1 implementation and testing states. <em>(est. 20-45 minutes)</em></li>
+<li>Created <code>P0_P1_CHANGES.md</code> as the implementation summary. <em>(est. 30-60 minutes)</em></li>
+<li>Created <code>P0_P1_TESTING.md</code> as the live runtime test checklist. <em>(est. 30-60 minutes)</em></li>
+<li>Documented the full M9K Small Arms, Assault Rifles, and Heavy Weapons catalogue dependencies. <em>(est. 20-45 minutes)</em></li>
+</ul>
+<h2 id="testing-status">Testing Status<a class="headerlink" href="#testing-status" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Static checks confirmed 114 addon prop paths and 97 addon player-model paths are registered. <em>(est. 2-4 hours)</em></li>
+<li>All 211 imported addon paths are unique. <em>(est. 2-4 hours)</em></li>
+<li>Shop-list table braces and registration order were checked after the import. <em>(est. 30-60 minutes)</em></li>
+<li>Live multiplayer, physics, map, UI, persistence, economy, and performance checks remain listed in <code>P0_P1_TESTING.md</code>. <em>(est. 2-4 hours)</em></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/redwolfeey/redwolfeey.github.io" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
